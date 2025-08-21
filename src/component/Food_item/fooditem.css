@@ -1,0 +1,56 @@
+.food-item{
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #00000015;
+    animation: fadeIn;
+}
+.food-item-img{
+width: 100%;
+border-radius: 15px 15px 0;
+
+}
+.food-item-info{
+    padding-top: 10px;
+}
+.food-rating{
+    padding: 7px;
+}
+.name{
+    font-weight: 600;
+    font-size: 17px;
+    
+}
+.food-rating{
+    display: flex;
+    justify-content: space-between;
+}
+.food-item-price{
+font-size: 20px;
+color: tomato;
+}
+.food-item-Cimg{
+    position: relative;
+}
+.addbt{
+    width: 35px;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    cursor: pointer;
+    border-radius: 50%;
+   
+}
+.add-Conrainer{
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px;
+    border-radius: 50px;
+    background-color: white;
+
+}
